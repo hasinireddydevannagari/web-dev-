@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration - Personal Details</title>
+</head>
+
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <h2>Page 1 - Personal Details</h2>
+
+    <hr>
+
+    <form action="academic.html">
+
+        <!-- Full Name -->
+
+        <label for="fullname">Full Name:</label>
+        <br><br>
+
+        <input type="text"
+               id="fullname"
+               placeholder="Enter your full name">
+
+        <br><br>
+
+        <!-- Email -->
+
+        <label for="email">Email Address:</label>
+        <br><br>
+
+        <input type="email"
+               id="email"
+               placeholder="Enter your email">
+
+        <br><br>
+
+        <!-- Phone Number -->
+
+        <label for="phone">Phone Number:</label>
+        <br><br>
+
+        <input type="tel"
+               id="phone"
+               placeholder="Enter 10-digit phone number"
+               pattern="[0-9]{10}">
+
+        <br><br>
+
+        <!-- Date of Birth -->
+
+        <label for="dob">Date of Birth:</label>
+        <br><br>
+
+        <input type="date"
+               id="dob">
+
+        <br><br>
+
+        <!-- Gender -->
+
+        <label>Gender:</label>
+
+        <br><br>
+
+        <input type="radio"
+               id="male"
+               name="gender"
+               value="Male">
+        <label for="male">Male</label>
+
+        <br>
+
+        <input type="radio"
+               id="female"
+               name="gender"
+               value="Female">
+        <label for="female">Female</label>
+
+        <br>
+
+        <input type="radio"
+               id="other"
+               name="gender"
+               value="Other">
+        <label for="other">Other</label>
+
+        <br><br>
+
+        <!-- Address -->
+
+        <label for="address">Address:</label>
+
+        <br><br>
+
+        <textarea id="address"
+                  rows="5"
+                  cols="40"
+                  placeholder="Enter your address"></textarea>
+
+        <br><br>
+
+        <!-- Next Button -->
+
+        <button type="submit">
+            Next →
+        </button>
+
+    </form>
+
+</body>
+
+</html>
